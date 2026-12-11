@@ -36,7 +36,7 @@ public class StudentService {
 
     @PostConstruct
     public void generateTestData() {
-        Random random = new Random(477); // Фиксированный seed для воспроизводимости
+        Random random = new Random(477);
 
         for (int i = 0; i < 50; i++) {
             String firstName = FIRST_NAMES[random.nextInt(FIRST_NAMES.length)];
@@ -148,6 +148,7 @@ public class StudentService {
 
         return existing;
     }
+
 
 
     public void deleteStudent(int id) {
