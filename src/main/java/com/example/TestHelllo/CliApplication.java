@@ -21,7 +21,13 @@ import java.io.PrintWriter;
                 OsInfoCommand.class,
                 OsResourcesCommand.class,
                 OsNetworkCommand.class,
-                OsMonitorCommand.class
+                OsMonitorCommand.class,
+                EvBasicCommand.class,
+                EvOnceCommand.class,
+                EvClassCommand.class,
+                EvAdvancedCommand.class,
+                EvBusCommand.class
+
         }
 )
 public class CliApplication implements Runnable {
